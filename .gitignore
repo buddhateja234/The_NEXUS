@@ -1,0 +1,29 @@
+# Node
+node_modules/
+**/node_modules/
+.next/
+**/dist/
+npm-debug.log*
+
+# Java / Maven
+**/target/
+*.class
+*.jar
+*.war
+
+# Go
+**/vendor/
+
+# Environment & secrets
+.env
+.env.local
+**/.env
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDEs
+.idea/
+.vscode/
+*.iml

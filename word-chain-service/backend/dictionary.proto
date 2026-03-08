@@ -1,0 +1,19 @@
+syntax = "proto3";
+
+package dictionary;
+
+// Dictionary validation service
+// This will be implemented by a separate microservice in the future
+service DictionaryService {
+  // Validate if a word exists in dictionary
+  rpc ValidateWord(WordRequest) returns (WordResponse);
+}
+
+message WordRequest {
+  string word = 1;
+}
+
+message WordResponse {
+  bool isValid = 1;
+  string message = 2;
+}
